@@ -2,6 +2,7 @@
 Table of Contents
 
 Chapter 1 Introduction 
+
 1.1 Introduction 
 1.2 Background of System Development 
 1.3 Objectives, significance and requirements of the design 
@@ -22,13 +23,13 @@ Chapter 2 System Design and Analysis
 
 Chapter 3 detailed database design 
 3.1 Database design overview 
-3.2 Detailed design of the database
-       3.2.1 User information table 
-       3.2.2 Administrator information table 
-       3.2.3 Appointment information table 
-       3.2.4 Spare parts Information Form 
-       3.2.5 Technician Information table 
-       3.2.6 Garage Information Sheet 
+3.2 Detailed design of the database 
+      3.2.1 User information table 
+      3.2.2 Administrator information table 
+      3.2.3 Reservation information table 
+      3.2.4 Parts Information Form 
+      3.2.5 Technician Information Sheet 
+      3.2.6 Garage Information Sheet
 3.3 Database Design Summary 
 3.4 Summary of this Chapter 
 
@@ -42,20 +43,11 @@ Chapter 4 System Implementation
 4.5 Summary of this chapter 
 
 Chapter 5 System Testing and Experience 
-5.1 System Testing 
+5.1 System Testing
 5.2 Debugging the system for operation 
-     5.2 Problem Generation and Solution 
+    5.2.1 Problem Generation and Solution 
 5.3 Summary of this chapter 
 
 Conclusion 
 References 
 Acknowledgements 
-
-
-
-
- 
-
-
-*** Translated with www.DeepL.com/Translator (free version) ***
-
